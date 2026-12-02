@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwz4y4jshbre",
+    "keyId": "68fdba8f057b",
+    "name": "AFFerry"
+  },
+  "displayName": "ViewJITAorders",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-viewjitaorders/releases/download/v1.2.1/evejs-viewjitaorders-1.2.1.zip"
+    }
+  ],
+  "id": "evejs-viewjitaorders",
+  "publishedAt": "2026-12-02",
+  "schemaVersion": 1,
+  "sha256": "30caa62b20d44e7b751001160aa2c48b6212feaee27fc6541a90555e2dd48aff",
+  "sizeBytes": 73563,
+  "source": "ZherryAbyss/evejs-mod-evejs-viewjitaorders",
+  "submittedAt": "2026-12-02T06:38:08.290Z",
+  "version": "1.2.1"
+}
