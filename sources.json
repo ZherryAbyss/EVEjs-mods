@@ -108,6 +108,7 @@
     "ZherryAbyss/evejs-mod-evejs-autotrade",
     "ZherryAbyss/evejs-mod-evejs-equipnotdecay",
     "ZherryAbyss/evejs-mod-evejs-viewjitaorders",
-    "fengkuangtm/evejs-mod-evejs-faction-sim-fork"
+    "fengkuangtm/evejs-mod-evejs-faction-sim-fork",
+    "ZherryAbyss/evejs-mod-evejs-mymodifier"
   ]
 }
