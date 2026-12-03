@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwz4y4jshbre",
+    "keyId": "68fdba8f057b",
+    "name": "AFFerry"
+  },
+  "displayName": "MyModifier",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.5.0/evejs-mymodifier-1.5.0.zip"
+    }
+  ],
+  "id": "evejs-mymodifier",
+  "publishedAt": "2026-12-03",
+  "schemaVersion": 1,
+  "sha256": "ae221be896e74749c7a775745a1873ce0845b6c03651e6323ceb46d600601f79",
+  "sizeBytes": 129268,
+  "source": "ZherryAbyss/evejs-mod-evejs-mymodifier",
+  "submittedAt": "2026-12-03T07:03:27.532Z",
+  "version": "1.5.0"
+}
