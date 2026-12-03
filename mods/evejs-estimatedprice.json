@@ -1,0 +1,24 @@
+{
+  "author": {
+    "id": "au-mwz4y4jshbre",
+    "keyId": "68fdba8f057b",
+    "name": "AFFerry"
+  },
+  "displayName": "物品估价取吉他价格",
+  "downloadParts": null,
+  "downloadUrls": [
+    {
+      "mirror": "github",
+      "priority": 1,
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-estimatedprice/releases/download/v1.1.1/evejs-estimatedprice-1.1.1.zip"
+    }
+  ],
+  "id": "evejs-estimatedprice",
+  "publishedAt": "2026-12-03",
+  "schemaVersion": 1,
+  "sha256": "664e5701c39f6ae7c33770b6190854cdef1db1c19f5f8c99122b82c19cfe50ee",
+  "sizeBytes": 75473,
+  "source": "ZherryAbyss/evejs-mod-evejs-estimatedprice",
+  "submittedAt": "2026-12-03T14:58:24.547Z",
+  "version": "1.1.1"
+}
