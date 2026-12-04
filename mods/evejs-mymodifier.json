@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.6.1/evejs-mymodifier-1.6.1.zip"
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-mymodifier/releases/download/v1.6.4/evejs-mymodifier-1.6.4.zip"
     }
   ],
   "id": "evejs-mymodifier",
   "publishedAt": "2026-12-04",
   "schemaVersion": 1,
-  "sha256": "5f2141b682c41c2ec083c6b0b805e6db1bc948933f381c61a15cbfc2ba54bcbe",
-  "sizeBytes": 143786,
+  "sha256": "1669136c83c54a93e3051e67f3e8cabfccada328d242759e8023de7df9c2cc42",
+  "sizeBytes": 138277,
   "source": "ZherryAbyss/evejs-mod-evejs-mymodifier",
-  "submittedAt": "2026-12-04T11:40:53.703Z",
-  "version": "1.6.1"
+  "submittedAt": "2026-12-04T12:36:22.756Z",
+  "version": "1.6.4"
 }
