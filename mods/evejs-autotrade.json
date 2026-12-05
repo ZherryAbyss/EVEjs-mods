@@ -10,15 +10,15 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade/releases/download/v1.3.1/evejs-autotrade-1.3.1.zip"
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade/releases/download/v1.3.3/evejs-autotrade-1.3.3.zip"
     }
   ],
   "id": "evejs-autotrade",
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-05",
   "schemaVersion": 1,
-  "sha256": "02eb00296c8566dfe669e60371529b52c8a2967c57ff191299328be5a7a58408",
-  "sizeBytes": 71353,
+  "sha256": "5428402c4f91aa0fc06ffee01f8ea53c545271a24d77cf28e488db3f57c16529",
+  "sizeBytes": 85600,
   "source": "ZherryAbyss/evejs-mod-evejs-autotrade",
-  "submittedAt": "2026-12-02T10:51:04.177Z",
-  "version": "1.3.1"
+  "submittedAt": "2026-12-05T16:13:14.236Z",
+  "version": "1.3.3"
 }
